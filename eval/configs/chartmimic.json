@@ -1,0 +1,37 @@
+{
+  "benchmark": "ChartMimic direct_1800",
+  "n_items": 1800,
+  "prompt": "You are an expert Python developer who specializes in writing matplotlib code based on a given picture. I found a very nice picture in a STEM paper, but there is no corresponding source code available. I need your help to generate the Python code that can reproduce the picture based on the picture I provide.\nNote that it is necessary to use figsize=({width}, {height}) to set the image size to match the original size.\nNow, please give me the matplotlib code that reproduces the picture below.",
+  "decoding": {
+    "n": 1,
+    "seed": 42,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0,
+    "presence_penalty": 0.0,
+    "max_tokens": 4096
+  },
+  "input_max_long_side": 2048,
+  "scoring": {
+    "low_level": "official Text/Color/Type/Layout evaluators, mean",
+    "compat": "pipelines/chartmimic_compat_aliases.py (symmetric)",
+    "failed_exec": "scored 0, kept in denominator",
+    "high_level": {
+      "judge": "gpt-4o via OpenAI-compatible endpoint (no dated snapshot)",
+      "temperature": 0,
+      "top_p": 1,
+      "max_tokens": 768,
+      "detail": "high",
+      "attempts": 3,
+      "report": "lower bound (missing=0) and upper bound (missing=100)"
+    }
+  },
+  "expected": {
+    "exec": 97.56,
+    "low": 73.95,
+    "high_lower": 75.6,
+    "high_upper": 75.65
+  },
+  "adapter": "adapters/chartmimic.py + adapters/chartmimic_metrics.py",
+  "pipeline": "pipelines/chartmimic_high_level_judge.py (High-L)"
+}

@@ -1,0 +1,2 @@
+﻿index,sample_id,job,status,attempts,conflict_seen,errors,first_valid,score,receipt_sha,Chart Types,Layout,Text Content,Data,Style,Clarity
+1318,chartmimic_direct:line_278,hw128_1318,attempts_exhausted,3,True,total_mismatch|total_mismatch|total_mismatch,,,,,,,,,

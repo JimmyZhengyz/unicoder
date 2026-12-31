@@ -1,0 +1,27 @@
+{
+ "accepted": "first valid response only",
+ "attempt_limit": 3,
+ "backoff": "global exponential, 429/timeout/5xx with concurrency reduction",
+ "concurrency": [
+  10,
+  12,
+  16
+ ],
+ "detail": "high",
+ "endpoint": "/v1/chat/completions",
+ "images": [
+  "reference",
+  "candidate"
+ ],
+ "model": "gpt-4o",
+ "n": 1756,
+ "params": {
+  "max_tokens": 768,
+  "model": "gpt-4o",
+  "n": 1,
+  "temperature": 0,
+  "top_p": 1
+ },
+ "prompt_sha": "38410b6ca93249f66b04f23f768377d742efe685915bd1d87be012d092ccf08e",
+ "stage": "B"
+}

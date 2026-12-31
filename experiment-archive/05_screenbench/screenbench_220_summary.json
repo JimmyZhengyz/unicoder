@@ -1,0 +1,10 @@
+{
+ "n": 220,
+ "metrics": {
+  "block_match": 0.8133,
+  "text": 0.9683,
+  "position": 0.7942,
+  "color": 0.8211,
+  "clip": 0.8764
+ }
+}

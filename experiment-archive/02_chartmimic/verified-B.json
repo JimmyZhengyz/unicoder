@@ -1,0 +1,50 @@
+{
+ "adaptive_peak": 16,
+ "aggregate_complete": false,
+ "all_receipts": "c20ed081b031fc55a222d4160fac926286b2f5b8977902fcaaf86c9e9b46ee35",
+ "attempt_histogram": {
+  "1": 1722,
+  "2": 29,
+  "3": 5
+ },
+ "attempts": 1795,
+ "attempts_exhausted": 1,
+ "denominator": 1800,
+ "errors": {
+  "ambiguous_subscore": 2,
+  "total_mismatch": 38
+ },
+ "extra_attempt_fraction": 0.021727019498607242,
+ "first_valid": 1755,
+ "first_valid_conflicts": 0,
+ "full_mean": null,
+ "missing": 1,
+ "model": "HW128",
+ "p50_seconds": 8.3416,
+ "pairs_with_conflict": 32,
+ "phase": "B",
+ "prompts": "38410b6ca93249f66b04f23f768377d742efe685915bd1d87be012d092ccf08e",
+ "raw_conflict_fraction": 0.02116991643454039,
+ "raw_conflicts": 38,
+ "raw_sum_errors": 38,
+ "requested_model": "gpt-4o",
+ "requested_pairs": 1756,
+ "retried_fraction": 0.0193621867881549,
+ "retried_pairs": 34,
+ "retry_requests": 39,
+ "returned_models": {
+  "gpt-4o": 1795
+ },
+ "rule": "first valid only, no score imputation for missing API results",
+ "submitted_pairs": 1756,
+ "sum_error_fraction": 0.02116991643454039,
+ "system_fingerprints": {
+  "null": 1795
+ },
+ "usage": {
+  "completion_tokens": 668414,
+  "prompt_tokens": 4082569,
+  "total_tokens": 4750983
+ },
+ "zero_execution": 44
+}

@@ -1,0 +1,4 @@
+seed,draws,chosen,render_errors,truncated,mean_tokens
+42,1000,371,0,235,1577.836
+43,1000,327,2,230,1565.404
+44,1000,302,0,240,1606.895

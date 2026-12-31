@@ -1,0 +1,56 @@
+{
+ "accepted": 27,
+ "completion_sha": "241869e4dfb3a24d08a059e75093570787096fa5d2e541b176c47656a6549777",
+ "counts": {
+  "rescored": 27,
+  "same_css": 457
+ },
+ "denominator": 484,
+ "eligible": 57,
+ "kept": 30,
+ "metrics": [
+  {
+   "ci_hi": 0.914419100702587,
+   "ci_lo": 0.875067964868439,
+   "metric": "block_match",
+   "value": 0.895274202967237
+  },
+  {
+   "ci_hi": 0.9735813035424963,
+   "ci_lo": 0.946151119264473,
+   "metric": "text",
+   "value": 0.9607475504178722
+  },
+  {
+   "ci_hi": 0.8943007546046782,
+   "ci_lo": 0.8639221881545796,
+   "metric": "position",
+   "value": 0.879686028998176
+  },
+  {
+   "ci_hi": 0.899726794619707,
+   "ci_lo": 0.869317329762475,
+   "metric": "color",
+   "value": 0.8852379216027777
+  },
+  {
+   "ci_hi": 0.8982096201440026,
+   "ci_lo": 0.8759752665053714,
+   "metric": "clip",
+   "value": 0.8878090927177225
+  }
+ ],
+ "outside": 3,
+ "retained_without_retry": 427,
+ "retry_finish": {
+  "length": 19,
+  "stop": 38
+ },
+ "score_sha": "7ec6690068c7f5cca6faca96c94a080b943cd8de8b0022ef6b5b15ef137cc77d",
+ "selector_sha": "c6e3a06e6073cfcb714373cd456477abc10329651c021a01a6dd74b6fa1c4866",
+ "status": {
+  "all_white_prediction": 5,
+  "metric_error": 3,
+  "ok": 476
+ }
+}

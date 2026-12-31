@@ -1,0 +1,48 @@
+{
+  "benchmark": "Design2Code",
+  "n_items": 484,
+  "protocol": "retry on truncated pages + deterministic CSS refinement",
+  "prompt": "You are an expert web developer who specializes in HTML and CSS.\nA user will provide you with a screenshot of a webpage.\nYou need to return a single html file that uses HTML and CSS to reproduce the given website.\nInclude all CSS code in the HTML file itself.\nIf it involves any images, use \"rick.jpg\" as the placeholder.\nSome images on the webpage are replaced with a blue rectangle as the placeholder, use \"rick.jpg\" for those as well.\nDo not hallucinate any dependencies to external files. You do not need to include JavaScript scripts for dynamic interactions.\nPay attention to things like size, text, position, and color of all the elements, as well as the overall layout.\nRespond with the content of the HTML+CSS file:",
+  "decoding_round1": {
+    "n": 1,
+    "seed": 42,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0,
+    "presence_penalty": 0.0,
+    "max_tokens": 4096
+  },
+  "decoding_retry": {
+    "n": 1,
+    "seed": 42,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0,
+    "presence_penalty": 0.0,
+    "max_tokens": 8192,
+    "applies_to": "all 57 round-1 outputs with finish_reason==length",
+    "adopted": "27/57"
+  },
+  "retry_prompt": "eval/pipelines/design2code_refine/assets/retry_template.txt",
+  "refinement": "container-level translate/width/gap/text-align + WCAG-guarded colour fixes from input-screenshot OCR anchors; model DOM/text preserved (asserted); needs macOS Apple Vision OCR (or precomputed OCR JSON)",
+  "scoring": {
+    "script": "official visual_score.py semantics",
+    "viewport": [
+      1280,
+      720
+    ],
+    "full_page": true,
+    "color_pool": 4096,
+    "clip": "ViT-B/32",
+    "platform": "macOS ARM64 CPU"
+  },
+  "expected": {
+    "block": 0.8953,
+    "text": 0.9607,
+    "position": 0.8797,
+    "color": 0.8852,
+    "clip": 0.8878
+  },
+  "adapter": "adapters/design2code.py + adapters/design2code_metrics.py",
+  "pipeline": "pipelines/design2code_refine/cli.py (ocr -> refine / select-retry) -> adapters/design2code.py -> adapters/design2code_metrics.py"
+}

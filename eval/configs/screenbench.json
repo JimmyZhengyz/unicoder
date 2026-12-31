@@ -1,0 +1,36 @@
+{
+  "n_items": 220,
+  "protocol": "single generation (N=1), no retry, no post-processing; 220 ids of ScreenBench_1000",
+  "prompt": "You are an expert web developer who specializes in HTML and CSS.\nA user will provide you with a screenshot of a webpage.\nYou need to return a single html file that uses HTML and CSS to reproduce the given website.\nInclude all CSS code in the HTML file itself.\nIf it involves any images, use \"rick.jpg\" as the placeholder.\nSome images on the webpage are replaced with a blue rectangle as the placeholder, use \"rick.jpg\" for those as well.\nDo not hallucinate any dependencies to external files. You do not need to include JavaScript scripts for dynamic interactions.\nPay attention to things like size, text, position, and color of all the elements, as well as the overall layout.\nRespond with the content of the HTML+CSS file:",
+  "decoding": {
+    "n": 1,
+    "seed": 42,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 0,
+    "presence_penalty": 0.0,
+    "max_tokens": 4096
+  },
+  "scoring": {
+    "viewport": [
+      1920,
+      1080
+    ],
+    "full_page": true,
+    "offline": true,
+    "color_pool": 4096,
+    "clip": "ViT-B/32",
+    "platform": "Linux"
+  },
+  "expected": {
+    "block": 0.8133,
+    "text": 0.9683,
+    "position": 0.7942,
+    "color": 0.8211,
+    "clip": 0.8764
+  },
+  "adapter": "adapters/screenbench.py",
+  "subset_file": "eval/configs/screenbench_subset.txt",
+  "pipeline": "pipelines/screenbench_eval.py (--full for all 1000)",
+  "benchmark": "ScreenBench (ScreenBench_1000 index, Leigest/ScreenCoder b0e49d2a5d937e93f712d4c281d4036ec2652a30)"
+}

@@ -1,0 +1,13 @@
+vllm
+transformers
+torch
+pillow
+numpy
+cairosvg
+scikit-image
+lpips
+playwright
+matplotlib
+pandas
+beautifulsoup4
+open_clip_torch

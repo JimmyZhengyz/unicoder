@@ -1,0 +1,42 @@
+{
+ "calls": 3000,
+ "cap": 159,
+ "chosen": {
+  "A": 371,
+  "S43": 327,
+  "S44": 302
+ },
+ "estimates": [
+  {
+   "hi": 74.90445807585036,
+   "lo": 73.06103948135953,
+   "metric": "low_level",
+   "selected": 73.99008089305036
+  },
+  {
+   "hi": 89.72140946142376,
+   "lo": 88.41174371704459,
+   "metric": "high_level",
+   "selected": 89.07029560804366
+  },
+  {
+   "hi": 83.72932211800438,
+   "lo": 82.32702742236913,
+   "metric": "score",
+   "selected": 83.03820972204633
+  }
+ ],
+ "extraction": {
+  "complete": 841,
+  "repaired": 159
+ },
+ "failure": 0,
+ "n": 1000,
+ "nonwhite": 982,
+ "score_sha": "b4942be87745fb21bf6c3acbfa1dd33a707464a83826e32e223017ed9d83230c",
+ "selected_tokens": 1379834,
+ "sha256_selections": "d5d7e1589a9b2f66a25ec5f3ca0138a834c047b24e1b8e30f8d69a6f6dc472b4",
+ "tokens": 4750135,
+ "white": 18,
+ "winner": "S3"
+}
